@@ -1,0 +1,5 @@
+DCT_compressor
+compressed.bin
+*.pgm
+rd_data.csv
+.DS_Store
