@@ -2,6 +2,31 @@
 
 A JPEG-inspired image compression system implemented from scratch in C++. The project covers the full encode-decode pipeline including 2D DCT, quantization, zigzag scanning, and run-length encoding, along with rate-distortion analysis.
 
+## Dependencies
+
+**C++ build**
+- `g++` or `clang++` with C++17 support
+- `make`
+
+**Image conversion**
+- `ffmpeg` — to convert input images to PGM format
+
+**Python plot**
+- Python 3
+- `matplotlib` — `pip3 install matplotlib`
+
+**macOS**
+```bash
+brew install ffmpeg
+pip3 install matplotlib
+```
+
+**Ubuntu/Debian**
+```bash
+sudo apt install g++ make ffmpeg python3 python3-pip
+pip3 install matplotlib
+```
+
 ## Pipeline
 
 ### Encoder (`main.cpp`)
